@@ -1,5 +1,5 @@
 # AKMAL Quranic Reporting System (AQRIS)
-
+TOKEN: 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
 AQRIS is a web-based system designed to digitize **daily Quranic learning reporting, monitoring, and analytics** for AKMAL Headquarters (HQ), branches (cawangan), teachers (guru), students, and parents.
 
 The system replaces manual reporting (books, WhatsApp) with a **structured, role-based platform** supporting **Tahsin**, **Hafazan 30 Juz**, and **Syahadah Al-Quran** programs.
